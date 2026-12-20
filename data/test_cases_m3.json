@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TC01",
+    "facts": {
+      "daya_masuk": "tidak",
+      "lampu_indikator": "tidak"
+    },
+    "expected": "R1"
+  },
+  {
+    "id": "TC02",
+    "facts": {
+      "daya_masuk": "ya",
+      "kipas_berputar": "ya",
+      "layar_tampil": "tidak"
+    },
+    "expected": "R2"
+  },
+  {
+    "id": "TC03",
+    "facts": {
+      "laptop_panas": "ya",
+      "kipas_kencang": "ya",
+      "mati_mendadak": "ya"
+    },
+    "expected": "R3"
+  },
+  {
+    "id": "TC04",
+    "facts": {
+      "charger_terpasang": "ya",
+      "baterai_tidak_bertambah": "ya"
+    },
+    "expected": "R4"
+  },
+  {
+    "id": "TC05",
+    "facts": {
+      "laptop_mati_saat_charger_dicabut": "ya"
+    },
+    "expected": "R5"
+  },
+  {
+    "id": "TC06",
+    "facts": {
+      "booting_berhasil": "ya",
+      "keyboard_bermasalah": "ya"
+    },
+    "expected": "R6"
+  },
+  {
+    "id": "TC07",
+    "facts": {
+      "booting_berhasil": "ya",
+      "touchpad_bermasalah": "ya"
+    },
+    "expected": "R6"
+  },
+  {
+    "id": "TC08",
+    "facts": {
+      "daya_masuk": "ya",
+      "kipas_berputar": "tidak",
+      "layar_tampil": "ya"
+    },
+    "expected": "not_mapped"
+  },
+  {
+    "id": "TC09",
+    "facts": {
+      "laptop_panas": "ya",
+      "kipas_kencang": "ya",
+      "mati_mendadak": "tidak"
+    },
+    "expected": "not_mapped"
+  },
+  {
+    "id": "TC10",
+    "facts": {
+      "charger_terpasang": "ya",
+      "baterai_tidak_bertambah": "tidak"
+    },
+    "expected": "not_mapped"
+  },
+  {
+    "id": "TC11",
+    "facts": {
+      "daya_masuk": "tidak",
+      "lampu_indikator": "tidak",
+      "laptop_mati_saat_charger_dicabut": "ya"
+    },
+    "expected": "R1+R5"
+  },
+  {
+    "id": "TC12",
+    "facts": {
+      "daya_masuk": "ya",
+      "kipas_berputar": "ya"
+    },
+    "expected": "need_clarification"
+  }
+]
