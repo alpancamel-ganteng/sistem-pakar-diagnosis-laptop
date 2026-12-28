@@ -1,29 +1,13 @@
-# Prototipe Diagnosis Laptop (M3)
-Prototipe versi 1 menggunakan Python dan Forward Chaining berdasarkan aturan R1–R6 dari M1.
+# Diagnosis Awal Kerusakan Laptop - Prototipe Versi 2 (M4)
+Python 3.9+, tanpa library tambahan.
 
-## Kebutuhan
-Python 3.9 atau lebih baru. Tidak memerlukan library tambahan.
+    python -m unittest discover -s tests -t . -v      # uji mesin dan pengaman (tanpa LLM)
+    export LLM_API_KEY=...                             # jangan di-commit
+    python -m src.app                                  # aplikasi
+    python -m eval.evaluate --ulang 1                  # evaluasi; lalu --ulang 3
 
-## Menjalankan
-Dari folder utama:
-```bash
-python src/main.py
-```
-Jawab pertanyaan dengan `ya` atau `tidak`; tekan Enter jika belum tahu.
+Model evaluasi M4: openai/gpt-oss-20b (Groq), suhu 0, prompt m4-v1.
 
-## Pengujian
-```bash
-python -m unittest discover -s tests -v
-```
+Pengaturan opsional: LLM_BASE_URL (default Groq), LLM_MODEL (default openai/gpt-oss-20b), LLM_JEDA (detik).
 
-## Struktur
-- `src/expert_system.py`: aturan dan mesin inferensi.
-- `src/main.py`: antarmuka terminal.
-- `tests/test_expert_system.py`: pengujian otomatis.
-- `data/test_cases_m3.json`: skenario uji contoh.
-
-## Peran LLM
-LLM belum diintegrasikan pada M3. Pada M4, LLM direncanakan mengekstrak kandidat fakta dari bahasa alami dan menyusun penjelasan. Pengguna mengonfirmasi fakta; Forward Chaining tetap menentukan diagnosis.
-
-## Batasan
-Hasil hanya dugaan awal. Sistem tidak menyarankan pembongkaran perangkat, tidak mengirim data pribadi ke layanan pihak ketiga, dan hanya mencakup aturan R1–R6.
+Gemini: LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai dan isi LLM_MODEL.
